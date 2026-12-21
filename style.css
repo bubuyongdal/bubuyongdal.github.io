@@ -106,6 +106,7 @@ h2{font-weight:900;font-size:clamp(26px,3.6vw,36px);line-height:1.35;color:var(-
 .svc-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 18px 18px;display:flex;flex-direction:column}
 .svc-card.hl{border:2px solid var(--accent);background:#fffafb;cursor:pointer;animation:wiggle 4.5s ease-in-out 1.5s infinite;transition:transform .2s,box-shadow .2s,background .2s}
 .svc-card.hl:hover,.svc-card.hl:focus-visible{animation:none;transform:translateY(-5px);box-shadow:0 12px 26px rgba(196,70,90,.28);background:#fff}
+.svc-card.hl + .svc-card.hl{animation-delay:3.75s}
 .svc-card .go{margin-top:auto;padding-top:14px;font-size:14px;font-weight:700;color:var(--accent);text-align:right}
 .svc-card.hl:hover .go{text-decoration:underline}
 @keyframes wiggle{0%,84%,100%{transform:translateX(0)}86%{transform:translateX(-6px)}88%{transform:translateX(6px)}90%{transform:translateX(-5px)}92%{transform:translateX(5px)}94%{transform:translateX(-3px)}96%{transform:translateX(3px)}98%{transform:translateX(0)}}
